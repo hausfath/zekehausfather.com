@@ -1,28 +1,175 @@
 {
   "source": "Media coverage",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "note": "Curated highlights plus major-outlet coverage from GDELT and Google News (past 12 months).",
   "items": [
     {
-      "title": "Why haven’t we had an Atlantic hurricane yet? Thank El Niño.",
-      "outlet": "Grist",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDIzYmlieFZCRmVLbllFQnVTaDhEdTdaZVZrcFI0RlRBeHdTaXpzaU5IQndJSGdJY2ZrYkZFUjRCU0d3Y3FxLUtKYmw3QkU2ZUlXamdJU2hfbmN0dEdTcG5neGlhUUhSaFZsa21JOVNFTFMtQ3hyT3FtNnJPakEtNW9iLXAyWjZIcFFUc1Q3elNud3lfR2xF?oc=5",
-      "date": "2026-09-25",
-      "note": ""
+      "title": "The arguments for and against BAAJA",
+      "outlet": "Yale Climate Connections",
+      "url": "https://yaleclimateconnections.org/2026/11/the-arguments-for-and-against-baaja/",
+      "date": "2026-11-30",
+      "note": "Quoted as a supporter of the federal permitting reform bill: 'Faster and more durable permits will matter far more for clean energy than for fossil fuels.'"
     },
     {
-      "title": "The worst El Niño in recorded history is brewing — here’s how governments must prepare",
-      "outlet": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ORmt5TXVTdUdvWkZiNzdTZWhJUnlaOG1ZaTR3REtaZUtIMHF5SjFseGRoS1p0a2ZINTRtZ3lUazFMbWRxcHVYbFp1OTdvYUNweFNINWZGbmhTUVBWdWU4?oc=5",
-      "date": "2026-09-22",
-      "note": ""
+      "title": "The planet has entered the terrible twos",
+      "outlet": "Canada's National Observer",
+      "url": "https://www.nationalobserver.com/newsletters/zero-carbon/2026/11/27/planet-has-entered-terrible-twos",
+      "date": "2026-11-27",
+      "note": "On daily global temperatures passing 2C above preindustrial levels in late November, a spike that 'smashed the prior record.'"
+    },
+    {
+      "title": "What Our Super El Niño Winter Has in Store",
+      "outlet": "Heatmap News",
+      "url": "https://heatmap.news/climate/winter-el-nino",
+      "date": "2026-11-27",
+      "note": "Cited among leading experts on what the peaking El Niño means for winter weather."
+    },
+    {
+      "title": "Macy's Thanksgiving Parade, Lead Azide, And Earth's Fever",
+      "outlet": "Forbes",
+      "url": "https://www.forbes.com/sites/marshallshepherd/2026/11/26/macys-thanksgiving-parade-lead-azide-and-earths-fever/",
+      "date": "2026-11-26",
+      "note": "Marshall Shepherd quotes him on the late-November spike: 'It's hard to overstate just how anomalously hot global temperatures have been over the past few days.'"
+    },
+    {
+      "title": "World has six consecutive days 2C above preindustrial levels for first time",
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time",
+      "date": "2026-11-25",
+      "note": "'Another day, another global temperature record,' with the previous daily record of 2.05C above the 1850-1900 baseline 'smashed.'"
+    },
+    {
+      "title": "Here's what's next after climate talks collapse: Reform, individual action, hope and more heat",
+      "outlet": "Associated Press",
+      "url": "https://www.latimes.com/environment/story/2026-11-25/heres-whats-next-after-climate-talks-collapse-reform-individual-action-hope-more-heat",
+      "date": "2026-11-25",
+      "note": "'This is yet another sign that the climate doesn't really care about our politics — either in the U.S. or COP.' (AP story, linked via the Los Angeles Times.)"
+    },
+    {
+      "title": "Daily global temperature anomaly hits record 2.23C above pre-industrial levels",
+      "outlet": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/daily-global-temperature-anomaly-hits-record-223c-above-pre-industrial-levels/4136124",
+      "date": "2026-11-24",
+      "note": "Noted that the Copernicus forecast model indicated the daily anomaly could reach 2.3C in the following days."
+    },
+    {
+      "title": "Why using rocks for carbon removal could eventually reduce crop growth",
+      "outlet": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/",
+      "date": "2026-11-23",
+      "note": "Speaking for Frontier, said early data from its enhanced weathering deals shows consistent weathering of rock across hundreds of fields."
+    },
+    {
+      "title": "How This Year's Super El Niño Will Worsen Global Hunger",
+      "outlet": "Wired",
+      "url": "https://www.wired.com/story/how-this-years-super-el-nino-will-worsen-global-hunger/",
+      "date": "2026-11-22",
+      "note": "'It's a triple whammy of high fertilizer costs, high energy costs, and now massive droughts across the tropics.' (First published by Yale Environment 360.)"
+    },
+    {
+      "title": "US could ease paths for energy projects. There are risks as well as benefits.",
+      "outlet": "The Christian Science Monitor",
+      "url": "https://www.csmonitor.com/USA/Politics/2026/1118/permitting-reform-energy-projects-congress",
+      "date": "2026-11-18",
+      "note": "Cites his permitting reform essay: 'Every year a solar farm spends waiting in line to connect to the grid is a year a gas or coal plant runs in its place.'"
+    },
+    {
+      "title": "Will this year's super El Niño push 2026 to be the warmest year on record?",
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/science/super-el-nino-2026-global-temperature-9.7409095",
+      "date": "2026-11-05",
+      "note": "Quotes his Carbon Brief analysis: 'This year's record-setting El Niño will have its largest effect on global temperatures in 2027.'"
+    },
+    {
+      "title": "This October is on track to be the hottest ever recorded",
+      "outlet": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/this-october-is-on-track-to-be-the-hottest-ever-recorded/",
+      "date": "2026-10-30",
+      "note": "Cites his projection with Andrew Dessler, based on Copernicus data, that 2026 is on track to be among the hottest years recorded, if not the hottest."
+    },
+    {
+      "title": "This year will be a super-duper El Niño. Here's what Canadians can expect this winter",
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/science/el-nino-winter-9.7398251",
+      "date": "2026-10-27",
+      "note": "On winter impacts: wetter conditions in the western and southeastern U.S., drier in the northwest U.S. and western Canada."
+    },
+    {
+      "title": "Super El Niño breaks sea temperature record weeks ahead of expected peak",
+      "outlet": "BBC Weather",
+      "url": "https://www.bbc.com/weather/articles/cmlye0d7q7zno",
+      "date": "2026-10-13",
+      "note": "'We are currently witnessing an El Niño event that is unprecedented in the historical record.'"
+    },
+    {
+      "title": "Why haven't we had an Atlantic hurricane yet? Thank El Niño.",
+      "outlet": "Grist",
+      "url": "https://grist.org/extreme-weather/why-havent-we-had-an-atlantic-hurricane-yet-thank-el-nino/",
+      "date": "2026-09-25",
+      "note": "'This event is already in record territory. And every model expects it to keep growing.'"
+    },
+    {
+      "title": "New Map Reveals Where This 'Super' El Niño Will Hit Hardest, and It's Not Pretty",
+      "outlet": "Gizmodo",
+      "url": "https://gizmodo.com/new-map-reveals-where-this-super-el-nino-will-hit-hardest-and-its-not-pretty-2000816783",
+      "date": "2026-09-24",
+      "note": "Covers his map of El Niño drought and flood risk, built from projections of 13 dynamical models."
     },
     {
       "title": "Opinion | The Climate May Have Some Surprises in Store",
       "outlet": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkx3ZGVVSHprMVFURjBYWkQyR1g0TEYtbDg3V3RrNERzV1MtTS02UU1YX0pHZDJ2T2FZSGxKUndWSmJpYm9aeHVEbDFFT0dZZHJUTldHQ1FZQXBPdWxaOWx3UThULWU2U3JvcmZxVFBFRTJkRUxKMkQ0WTBmUEtHYw?oc=5",
+      "url": "https://www.nytimes.com/2026/09/22/opinion/climate-temperature-extreme.html",
       "date": "2026-09-22",
-      "note": ""
+      "note": "Op-ed with David Wallace-Wells on why uncertainty in the climate's response to emissions keeps severe warming outcomes in play."
+    },
+    {
+      "title": "The worst El Niño in recorded history is brewing — here's how governments must prepare",
+      "outlet": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-02939-x",
+      "date": "2026-09-22",
+      "note": "His Nature commentary on the record 2026/27 El Niño, its expected impacts, and how governments should prepare."
+    },
+    {
+      "title": "El Niño on course to shatter all-time record as ocean logs 100 days of extreme heat",
+      "outlet": "The Independent",
+      "url": "https://www.independent.co.uk/climate-change/news/el-nino-ocean-temperature-record-b3054000.html",
+      "date": "2026-09-22",
+      "note": "The Niño 3.4 anomaly reached 3.07C, 'a statistical tie with the record set on 18 November 2015.'"
+    },
+    {
+      "title": "El Niño weather pattern enters record territory: Scientist",
+      "outlet": "Phys.org",
+      "url": "https://phys.org/news/2026-09-el-nio-weather-pattern-territory.html",
+      "date": "2026-09-22",
+      "note": "Wire story built on his figures showing the tropical Pacific anomaly at 3.07°C, tying the 2015-16 El Niño."
+    },
+    {
+      "title": "'Jaw-dropping' El Niño bursts through temperature record months before peak",
+      "outlet": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/sep/21/super-el-nino-temperature-record",
+      "date": "2026-09-21",
+      "note": "Past very strong El Niños brought hundreds of billions of dollars in damages; 'this event is leaving those past ones in the dust.'"
+    },
+    {
+      "title": "AI Agents Are Using an Outrageous Amount of Electricity",
+      "outlet": "Futurism",
+      "url": "https://futurism.com/future-society/ai-agents-electricity-study-energy-refrigerator",
+      "date": "2026-09-15",
+      "note": "On his estimate that his agentic coding sessions used 1.2 to 5.9 kWh per day over eight weeks."
+    },
+    {
+      "title": "The Super El Niño Has Arrived",
+      "outlet": "Sierra Magazine",
+      "url": "https://www.sierraclub.org/sierra/super-el-nino-has-arrived",
+      "date": "2026-09-13",
+      "note": "'The one silver lining for the US is that El Niño events are generally associated with much lower Atlantic hurricane activity.'"
+    },
+    {
+      "title": "Global heat stuck on high. Scientists say August was Earth's hottest month they've measured.",
+      "outlet": "Associated Press",
+      "url": "https://www.wsls.com/news/world/2026/09/10/global-heat-stuck-on-high-scientists-say-august-was-earths-hottest-month-theyve-measured/",
+      "date": "2026-09-10",
+      "note": "'It is increasingly likely that 2026 ends up beating 2024 as the warmest year on record, and almost certain that 2027 beats both.' (AP story, linked via WSLS.)"
     },
     {
       "title": "Research suggests global warming has increased 'super' El Niño's punch",

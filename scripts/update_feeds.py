@@ -324,21 +324,23 @@ def update_media():
 
     # Source 2: Google News RSS — screened to major outlets by source name.
     try:
-        q = '"Zeke Hausfather"'
-        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q) +
-               "&hl=en-US&gl=US&ceid=US:en")
+        # The default search is relevance-ranked and can return nothing recent
+        # (it surfaced no story newer than 2026-09-25 for two months), so also
+        # run a date-restricted query that only returns the last 90 days.
+        base = "https://news.google.com/rss/search?q={}&hl=en-US&gl=US&ceid=US:en"
         before = len(auto)
-        for i in parse_rss_items(fetch(url)):
-            title, outlet = i["title"], i["source"]
-            if not outlet and " - " in title:
-                title, outlet = title.rsplit(" - ", 1)
-            elif outlet and title.endswith(" - " + outlet):
-                title = title[: -(len(outlet) + 3)]
-            if any(s in (outlet + " " + i["url"]).lower() for s in SELF_SOURCES):
-                continue
-            name = outlet_from_name(outlet)
-            if name:
-                add(clean(title, 200), name, i["url"], i["date"])
+        for q in ('"Zeke Hausfather"', '"Zeke Hausfather" when:90d'):
+            for i in parse_rss_items(fetch(base.format(urllib.parse.quote(q)))):
+                title, outlet = i["title"], i["source"]
+                if not outlet and " - " in title:
+                    title, outlet = title.rsplit(" - ", 1)
+                elif outlet and title.endswith(" - " + outlet):
+                    title = title[: -(len(outlet) + 3)]
+                if any(s in (outlet + " " + i["url"]).lower() for s in SELF_SOURCES):
+                    continue
+                name = outlet_from_name(outlet)
+                if name:
+                    add(clean(title, 200), name, i["url"], i["date"])
         ok = True
         print(f"    Google News: +{len(auto) - before} major-outlet hits")
     except Exception as e:
@@ -352,7 +354,7 @@ def update_media():
     cutoff = (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%d")
     out = [m for m in (curated + auto) if not m.get("date") or m["date"] >= cutoff]
     out.sort(key=lambda m: m.get("date", ""), reverse=True)
-    out = out[:40]
+    out = out[:60]
     write_json("media.json", {
         "source": "Media coverage", "updated": today(),
         "note": "Curated highlights plus major-outlet coverage from GDELT and Google News (past 12 months).",
