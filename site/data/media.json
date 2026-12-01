@@ -1,6 +1,6 @@
 {
   "source": "Media coverage",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Curated highlights plus major-outlet coverage from GDELT and Google News (past 12 months).",
   "items": [
     {
@@ -172,6 +172,20 @@
       "note": "'It is increasingly likely that 2026 ends up beating 2024 as the warmest year on record, and almost certain that 2027 beats both.' (AP story, linked via WSLS.)"
     },
     {
+      "title": "August was Earth hottest month , European climate agency finds",
+      "outlet": "CBC News",
+      "url": "https://www.cbc.ca/news/science/august-2026-hottest-month-9.7338753",
+      "date": "2026-09-10",
+      "note": ""
+    },
+    {
+      "title": "Global heat stuck on high : August was Earth hottest month on record , scientists say",
+      "outlet": "NBC News",
+      "url": "https://www.nbcnews.com/world/europe/earth-hottest-month-record-global-heat-record-high-august-rcna596975",
+      "date": "2026-09-10",
+      "note": ""
+    },
+    {
       "title": "Research suggests global warming has increased 'super' El Niño's punch",
       "outlet": "Los Angeles Times",
       "url": "https://www.latimes.com/environment/story/2026-09-04/research-suggests-global-warming-has-increased-super-el-ninos-punch",
@@ -305,13 +319,6 @@
       "note": "Drew on his and Robert Rohde's Berkeley Earth briefing: the event is 'more likely than not to be the strongest El Niño ever observed.'"
     },
     {
-      "title": "'Mind-blowing' El Niño stuns scientists. Why are they so concerned?",
-      "outlet": "USA Today",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSTlPamlOOWJVX3JkVmRtMGZ0aDVyM3kySEFiR3VmWklnZGk1U1YtZkhsTFVXeVdLbnJxT01kTUd4Sm9WbWNUc3ZVb0RnVnh4cXBoaDA4NFFoZTRuRVF0MEpKd0Jlek9HRFZCWmZDWkdueTBKY0xCOExTM1RMcVRibU9oVkI5b2RmQzRfTGlmcGlsdnRHNzdKMHNnUEU?oc=5",
-      "date": "2026-07-25",
-      "note": ""
-    },
-    {
       "title": "The 2026 El Niño Is on Track to Be the Strongest on Record",
       "outlet": "Wired",
       "url": "https://www.wired.com/story/2026-el-nino-the-strongest-in-150-years/",
@@ -408,13 +415,6 @@
       "url": "https://www.nature.com/articles/d41586-026-01477-w",
       "date": "2026-05-12",
       "note": "Featured for using AI to code new climate-data visualizations, including his 3D tree-ring temperature plots."
-    },
-    {
-      "title": "WATCH — Why El Niño could make 2026 the hottest year ever recorded | videoclip | Kids News",
-      "outlet": "CBC News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFhEaTJYS0dUbkdDM1djSjRLMlg1OGNMYzh3dG5qZG5oLWdjUngwOTVqT01JcWZ0NjUtdW94QUdneVZBTlhCa3dqcFNsUUlXUkl5anlEZm9yb2tfaUlxNjFxdmJWUHVMM1g1b1dTc3FnR2Y2eHBPREQ1NFMtZTkwS0JBNFRJNU9zc3hKdENWeXFnUHpfZDFKYUpibGpFdw?oc=5",
-      "date": "2026-03-24",
-      "note": ""
     }
   ]
 }
