@@ -1,8 +1,15 @@
 {
   "source": "The Climate Brink",
   "author_url": "https://www.theclimatebrink.com/",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "posts": [
+    {
+      "title": "The first month above 2C",
+      "url": "https://www.theclimatebrink.com/p/the-first-month-above-2c",
+      "date": "2026-12-02",
+      "description": "A record El Niño on top of accelerating warming has pushed November 2026 far beyond any month we have seen before",
+      "author": "Zeke Hausfather"
+    },
     {
       "title": "We can’t decarbonize if we can’t build",
       "url": "https://www.theclimatebrink.com/p/we-cant-decarbonize-if-we-cant-build",
@@ -50,13 +57,6 @@
       "url": "https://www.theclimatebrink.com/p/my-new-nyt-op-ed-on-climate-change",
       "date": "2026-09-22",
       "description": "We’ve made real progress bending down the curve of emissions, but risks remain far too high for complacency",
-      "author": "Zeke Hausfather"
-    },
-    {
-      "title": "What we can and cannot say about climate change and the Nepal disaster",
-      "url": "https://www.theclimatebrink.com/p/what-we-can-and-cannot-say-about",
-      "date": "2026-08-28",
-      "description": "Formal attribution is premature, but the collapse happened on a rapidly warming mountain in a valley losing its ice",
       "author": "Zeke Hausfather"
     }
   ]
