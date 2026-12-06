@@ -1,23 +1,23 @@
 {
   "source": "GitHub",
   "profile_url": "https://github.com/hausfath",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "repos": [
+    {
+      "name": "cmip7-analysis",
+      "url": "https://github.com/hausfath/cmip7-analysis",
+      "description": "CMIP7 historical warming and climate sensitivity compared with observations and CMIP6",
+      "language": "Python",
+      "stars": 1,
+      "updated": "2026-11-30"
+    },
     {
       "name": "climate-dashboard",
       "url": "https://github.com/hausfath/climate-dashboard",
       "description": "Interactive global temperature dashboard using ERA5 data with ML-powered projections",
       "language": "Python",
       "stars": 15,
-      "updated": "2026-12-05"
-    },
-    {
-      "name": "cmip7-analysis",
-      "url": "https://github.com/hausfath/cmip7-analysis",
-      "description": "CMIP7 historical warming and climate sensitivity compared with observations and CMIP6",
-      "language": "Python",
-      "stars": 0,
-      "updated": "2026-11-30"
+      "updated": "2026-12-06"
     },
     {
       "name": "datacenter-methane",
