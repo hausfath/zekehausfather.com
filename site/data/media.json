@@ -1,8 +1,29 @@
 {
   "source": "Media coverage",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "note": "Curated highlights plus major-outlet coverage from GDELT and Google News (past 12 months).",
   "items": [
+    {
+      "title": "El Niño now strongest on record amid 'gobsmacking' temperatures",
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmt5bnNSYzJDbWFnNm5HYmNEZEVwbi1vRVB6bnJRMDJqSko3RWVlaHVnalBEeHc2cDY1bXlzbHBYSnZwQWVPNktUUWl2ZWM1Sl9MVnRkZkhiRHQ0azlPOWJBZGRUVFRGai0zb1pBV25ZU2JOeWtaZ3ZBUTliWEtxaUlUcnlTWVVEMHU5NERLQVJmU0hLOEl4M1dGeFNzdndjOFMyWmNn?oc=5",
+      "date": "2026-12-03",
+      "note": ""
+    },
+    {
+      "title": "This was the warmest November on record. December and January could be the same",
+      "outlet": "CBC News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vcGd2dXJfTTR4LVBxNjY3ajJ4YXBjTWdPdkZUbjI1dV9hN0FSWHFsWUNrZFprVFVZOGk1R18tNjlreGNSX2MyS2c0REdfOXF2NXJhSWxHZ0ZhWjBJdVlvVG1oeUo2ME12WmRhMDNPWXU?oc=5",
+      "date": "2026-12-02",
+      "note": ""
+    },
+    {
+      "title": "November just delivered the warmest month in recorded history",
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWWg3VkpQZ0hQbW5fWXRxSTVVTk5Rb05hSFlJSGRHVUNvYnhjbGZOaWhQWFdfOE5PSzdrUFpOdHBpWE9faDEweTY2YnlTR1F1d2xNVGVnMHlrRVJ5OV9CT3ROMUVsc0FxLVpVU1FRN3lmVjN3NERJMnpnczhMSjJhSGZQb0FWdTF3OWVSc0c0UlRUYnV6ZjRqSWFiaHFFU1hBTUYtSEt2Z3FFQnJkcVBzbkRNZ3VISkRKSHpV?oc=5",
+      "date": "2026-12-02",
+      "note": ""
+    },
     {
       "title": "The arguments for and against BAAJA",
       "outlet": "Yale Climate Connections",
@@ -72,6 +93,13 @@
       "url": "https://www.csmonitor.com/USA/Politics/2026/1118/permitting-reform-energy-projects-congress",
       "date": "2026-11-18",
       "note": "Cites his permitting reform essay: 'Every year a solar farm spends waiting in line to connect to the grid is a year a gas or coal plant runs in its place.'"
+    },
+    {
+      "title": "BAAJA: Who’s in favor and who’s opposed?",
+      "outlet": "Yale Climate Connections",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzNQM3V2UGwxUlY1T3lJOEFwZWxUbUtVX0ZFb1VTcE1DdGl0dmpjVjBtM1lDWVZpZjJFSkp2bHJLWVpVaUFYRTVxXzlzWEN2SndKNExnQTBxTlJrUmJ2X2ZEcktlS2kxWVZmS0otMHJOaEMwTEE3OVZLdXFqTldfRWNEZ19QSEU?oc=5",
+      "date": "2026-11-18",
+      "note": ""
     },
     {
       "title": "Will this year's super El Niño push 2026 to be the warmest year on record?",
@@ -170,20 +198,6 @@
       "url": "https://www.wsls.com/news/world/2026/09/10/global-heat-stuck-on-high-scientists-say-august-was-earths-hottest-month-theyve-measured/",
       "date": "2026-09-10",
       "note": "'It is increasingly likely that 2026 ends up beating 2024 as the warmest year on record, and almost certain that 2027 beats both.' (AP story, linked via WSLS.)"
-    },
-    {
-      "title": "August was Earth hottest month , European climate agency finds",
-      "outlet": "CBC News",
-      "url": "https://www.cbc.ca/news/science/august-2026-hottest-month-9.7338753",
-      "date": "2026-09-10",
-      "note": ""
-    },
-    {
-      "title": "Global heat stuck on high : August was Earth hottest month on record , scientists say",
-      "outlet": "NBC News",
-      "url": "https://www.nbcnews.com/world/europe/earth-hottest-month-record-global-heat-record-high-august-rcna596975",
-      "date": "2026-09-10",
-      "note": ""
     },
     {
       "title": "Research suggests global warming has increased 'super' El Niño's punch",
@@ -319,6 +333,13 @@
       "note": "Drew on his and Robert Rohde's Berkeley Earth briefing: the event is 'more likely than not to be the strongest El Niño ever observed.'"
     },
     {
+      "title": "'Mind-blowing' El Niño stuns scientists. Why are they so concerned?",
+      "outlet": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSTlPamlOOWJVX3JkVmRtMGZ0aDVyM3kySEFiR3VmWklnZGk1U1YtZkhsTFVXeVdLbnJxT01kTUd4Sm9WbWNUc3ZVb0RnVnh4cXBoaDA4NFFoZTRuRVF0MEpKd0Jlek9HRFZCWmZDWkdueTBKY0xCOExTM1RMcVRibU9oVkI5b2RmQzRfTGlmcGlsdnRHNzdKMHNnUEU?oc=5",
+      "date": "2026-07-25",
+      "note": ""
+    },
+    {
       "title": "The 2026 El Niño Is on Track to Be the Strongest on Record",
       "outlet": "Wired",
       "url": "https://www.wired.com/story/2026-el-nino-the-strongest-in-150-years/",
@@ -401,20 +422,6 @@
       "url": "https://www.bbc.co.uk/news/resources/idt-54f4e985-a7fb-48b2-8246-f3be0d699402",
       "date": "2026-06-02",
       "note": "Quoted that 2027 is very likely to be the world's warmest year on record; the feature used his El Niño forecast."
-    },
-    {
-      "title": "Climate Change's Worst-Case Scenario Is Officially Canceled",
-      "outlet": "The New York Times",
-      "url": "https://www.nytimes.com/2026/05/26/climate/emissions-worst-case-scenario-rcp.html",
-      "date": "2026-05-26",
-      "note": "On the retirement of the RCP8.5 worst-case scenario, drawing on his work with Glen Peters."
-    },
-    {
-      "title": "How to vibe code in science: early adopters share their tips",
-      "outlet": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-01477-w",
-      "date": "2026-05-12",
-      "note": "Featured for using AI to code new climate-data visualizations, including his 3D tree-ring temperature plots."
     }
   ]
 }
