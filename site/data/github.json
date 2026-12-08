@@ -1,8 +1,16 @@
 {
   "source": "GitHub",
   "profile_url": "https://github.com/hausfath",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "repos": [
+    {
+      "name": "agu26-schedule",
+      "url": "https://github.com/hausfath/agu26-schedule",
+      "description": "Phone-friendly personal schedule for AGU26 (CDR, climate sensitivity, observed temperature, SRM, CMIP7)",
+      "language": "Python",
+      "stars": 0,
+      "updated": "2026-12-07"
+    },
     {
       "name": "cmip7-analysis",
       "url": "https://github.com/hausfath/cmip7-analysis",
@@ -17,7 +25,7 @@
       "description": "Interactive global temperature dashboard using ERA5 data with ML-powered projections",
       "language": "Python",
       "stars": 15,
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     {
       "name": "datacenter-methane",
@@ -42,14 +50,6 @@
       "language": "Python",
       "stars": 0,
       "updated": "2026-10-23"
-    },
-    {
-      "name": "permitting-scorecard-2026",
-      "url": "https://github.com/hausfath/permitting-scorecard-2026",
-      "description": "Provision-by-provision scorecard of the 2026 Senate permitting deal and its likely US emissions effects",
-      "language": "Python",
-      "stars": 0,
-      "updated": "2026-12-01"
     }
   ]
 }
