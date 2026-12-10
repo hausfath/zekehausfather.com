@@ -1,8 +1,15 @@
 {
   "source": "The Climate Brink",
   "author_url": "https://www.theclimatebrink.com/",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "posts": [
+    {
+      "title": "Global warming has accelerated, but will that acceleration continue?",
+      "url": "https://www.theclimatebrink.com/p/global-warming-has-accelerated-but",
+      "date": "2026-12-09",
+      "description": "In scenarios close to current policies, the past decade may be as fast as human-driven warming gets",
+      "author": "Zeke Hausfather"
+    },
     {
       "title": "The first month above 2C",
       "url": "https://www.theclimatebrink.com/p/the-first-month-above-2c",
@@ -50,13 +57,6 @@
       "url": "https://www.theclimatebrink.com/p/the-impacts-of-this-years-record",
       "date": "2026-09-28",
       "description": "El Niño will drive severe drought from Indonesia to the Southern Africa and northern South America, with wetter winters from the US Gulf Coast to Southern South America.",
-      "author": "Zeke Hausfather"
-    },
-    {
-      "title": "My new NYT op-ed on climate change risk",
-      "url": "https://www.theclimatebrink.com/p/my-new-nyt-op-ed-on-climate-change",
-      "date": "2026-09-22",
-      "description": "We’ve made real progress bending down the curve of emissions, but risks remain far too high for complacency",
       "author": "Zeke Hausfather"
     }
   ]
