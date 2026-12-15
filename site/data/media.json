@@ -1,13 +1,34 @@
 {
   "source": "Media coverage",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "note": "Curated highlights plus major-outlet coverage from GDELT and Google News (past 12 months).",
   "items": [
+    {
+      "title": "Super El Niño will temporarily reduce the rate at which the planet is warming",
+      "outlet": "New Scientist",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHphXzh0Rl8yU2JSUkhsYkxPX1N2cThUbXp1SkJNV0VJeTBpSG42TEhRa2FydkRHOU10RE81Q3VveU9vR2h1cW55emtzS3ZjUXlFR3JoZUtnS1hOMnN6RU5ueER4R0VwbG5FVWxQUkZHWk1KNmRGQ0haMFpiRXJ4cE9VOWViM2htMDhiMGFoX1h0MUw2N1M2NGxlbTg0clpwZ2V1SmI4alZ5YTVHRlk2Rw?oc=5",
+      "date": "2026-12-07",
+      "note": ""
+    },
+    {
+      "title": "November just ‘shattered’ another dire temperature record—the first month above 2 degrees C of warming",
+      "outlet": "Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZmIwQlB6ejZuR2t3VEwtTHVYMktxLTJlbXJSclVwTkVZenhNdjlSOEozTmd2THJaZEs1R0hUVlFJOE44RmZDalgwZi1zVUVad1RnVGt1OV9Sekl6blB0M3VneXl5bWRWd0sxMEhQRERxZkFFYnBOUnlqWkhLMXdQWUFTbzBzcE1idW9qZEpXN3lnaFgzcVg4VGdqdW5oMUdudl9YSnhOeXplMWhLYi1WZGRfVjZCQmlCbVVSb01RejlWbmJHU0taVWNiVzRFUXd1Xy1aN1JKM3JtbHFX?oc=5",
+      "date": "2026-12-03",
+      "note": ""
+    },
     {
       "title": "El Niño now strongest on record amid 'gobsmacking' temperatures",
       "outlet": "USA Today",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmt5bnNSYzJDbWFnNm5HYmNEZEVwbi1vRVB6bnJRMDJqSko3RWVlaHVnalBEeHc2cDY1bXlzbHBYSnZwQWVPNktUUWl2ZWM1Sl9MVnRkZkhiRHQ0azlPOWJBZGRUVFRGai0zb1pBV25ZU2JOeWtaZ3ZBUTliWEtxaUlUcnlTWVVEMHU5NERLQVJmU0hLOEl4M1dGeFNzdndjOFMyWmNn?oc=5",
       "date": "2026-12-03",
+      "note": ""
+    },
+    {
+      "title": "November just delivered the warmest month in recorded history",
+      "outlet": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWWg3VkpQZ0hQbW5fWXRxSTVVTk5Rb05hSFlJSGRHVUNvYnhjbGZOaWhQWFdfOE5PSzdrUFpOdHBpWE9faDEweTY2YnlTR1F1d2xNVGVnMHlrRVJ5OV9CT3ROMUVsc0FxLVpVU1FRN3lmVjN3NERJMnpnczhMSjJhSGZQb0FWdTF3OWVSc0c0UlRUYnV6ZjRqSWFiaHFFU1hBTUYtSEt2Z3FFQnJkcVBzbkRNZ3VISkRKSHpV?oc=5",
+      "date": "2026-12-02",
       "note": ""
     },
     {
@@ -18,10 +39,10 @@
       "note": ""
     },
     {
-      "title": "November just delivered the warmest month in recorded history",
-      "outlet": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWWg3VkpQZ0hQbW5fWXRxSTVVTk5Rb05hSFlJSGRHVUNvYnhjbGZOaWhQWFdfOE5PSzdrUFpOdHBpWE9faDEweTY2YnlTR1F1d2xNVGVnMHlrRVJ5OV9CT3ROMUVsc0FxLVpVU1FRN3lmVjN3NERJMnpnczhMSjJhSGZQb0FWdTF3OWVSc0c0UlRUYnV6ZjRqSWFiaHFFU1hBTUYtSEt2Z3FFQnJkcVBzbkRNZ3VISkRKSHpV?oc=5",
-      "date": "2026-12-02",
+      "title": "November was the first-ever month to breach 2°C warming benchmark",
+      "outlet": "New Scientist",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcTJaRUtNWE5yVHRUdVpZOXdRT1dQLW4yRFo3aUZ2WV94aEZzajlMUHlFLXpwSGI0ckZlQlc3SjlmVVNvelJnWjFZc00zeXNDY2FyRFNFUTVweVhxWk9ZUTJZNFFXNzJmcUU5Z1JMQUktc05ZajNwSkUwcjBKa1dGMGs2ZUxlczk1Qk5KbHdjMm5obzRvOWxwQzhOWlNCOXhUZ21LTi1TekhBelYySGpZ?oc=5",
+      "date": "2026-12-01",
       "note": ""
     },
     {
@@ -93,13 +114,6 @@
       "url": "https://www.csmonitor.com/USA/Politics/2026/1118/permitting-reform-energy-projects-congress",
       "date": "2026-11-18",
       "note": "Cites his permitting reform essay: 'Every year a solar farm spends waiting in line to connect to the grid is a year a gas or coal plant runs in its place.'"
-    },
-    {
-      "title": "BAAJA: Who’s in favor and who’s opposed?",
-      "outlet": "Yale Climate Connections",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzNQM3V2UGwxUlY1T3lJOEFwZWxUbUtVX0ZFb1VTcE1DdGl0dmpjVjBtM1lDWVZpZjJFSkp2bHJLWVpVaUFYRTVxXzlzWEN2SndKNExnQTBxTlJrUmJ2X2ZEcktlS2kxWVZmS0otMHJOaEMwTEE3OVZLdXFqTldfRWNEZ19QSEU?oc=5",
-      "date": "2026-11-18",
-      "note": ""
     },
     {
       "title": "Will this year's super El Niño push 2026 to be the warmest year on record?",
@@ -408,20 +422,6 @@
       "url": "https://www.washingtonpost.com/weather/2026/06/12/why-notably-warm-start-year-foreshadows-whats-ahead/",
       "date": "2026-06-12",
       "note": "Featured his Climate Dashboard and 2026/2027 global temperature projections."
-    },
-    {
-      "title": "Why climate scientists have dropped a worst-case scenario",
-      "outlet": "The Christian Science Monitor",
-      "url": "https://www.csmonitor.com/Environment/2026/0603/climate-change-rcp-8.5",
-      "date": "2026-06-03",
-      "note": "Quoted on how RCP8.5 wrongly became known as the 'business as usual' scenario through a game of telephone."
-    },
-    {
-      "title": "Prepare for El Niño, UN warns: it could be the strongest in decades",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/news/resources/idt-54f4e985-a7fb-48b2-8246-f3be0d699402",
-      "date": "2026-06-02",
-      "note": "Quoted that 2027 is very likely to be the world's warmest year on record; the feature used his El Niño forecast."
     }
   ]
 }
