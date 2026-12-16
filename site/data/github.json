@@ -1,8 +1,16 @@
 {
   "source": "GitHub",
   "profile_url": "https://github.com/hausfath",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "repos": [
+    {
+      "name": "gmst-year-ahead-forecast",
+      "url": "https://github.com/hausfath/gmst-year-ahead-forecast",
+      "description": "Statistical year-ahead forecast of global mean surface temperature and ENSO removal with an exponential lag kernel",
+      "language": "Python",
+      "stars": 0,
+      "updated": "2026-12-15"
+    },
     {
       "name": "cmip7-analysis",
       "url": "https://github.com/hausfath/cmip7-analysis",
@@ -25,7 +33,7 @@
       "description": "Interactive global temperature dashboard using ERA5 data with ML-powered projections",
       "language": "Python",
       "stars": 15,
-      "updated": "2026-12-14"
+      "updated": "2026-12-16"
     },
     {
       "name": "datacenter-methane",
@@ -42,14 +50,6 @@
       "language": "HTML",
       "stars": 0,
       "updated": "2026-10-29"
-    },
-    {
-      "name": "biomass_map",
-      "url": "https://github.com/hausfath/biomass_map",
-      "description": "Interactive BiCRS/BECCS feedstock, CO2 storage & best-use-of-biomass map (Frontier strategy tool)",
-      "language": "Python",
-      "stars": 0,
-      "updated": "2026-12-08"
     }
   ]
 }
