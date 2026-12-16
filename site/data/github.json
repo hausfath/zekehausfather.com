@@ -4,6 +4,14 @@
   "updated": "2026-12-16",
   "repos": [
     {
+      "name": "cmip6-land-ocean-ratio",
+      "url": "https://github.com/hausfath/cmip6-land-ocean-ratio",
+      "description": "CMIP6 land/ocean warming ratios compared with observations (land air temperature over SST, like for like)",
+      "language": "Python",
+      "stars": 0,
+      "updated": "2026-12-16"
+    },
+    {
       "name": "gmst-year-ahead-forecast",
       "url": "https://github.com/hausfath/gmst-year-ahead-forecast",
       "description": "Statistical year-ahead forecast of global mean surface temperature and ENSO removal with an exponential lag kernel",
@@ -42,14 +50,6 @@
       "language": "Python",
       "stars": 1,
       "updated": "2026-12-10"
-    },
-    {
-      "name": "saf-vs-cdr-explorer",
-      "url": "https://github.com/hausfath/saf-vs-cdr-explorer",
-      "description": "Interactive explorer: sustainable aviation fuel vs carbon removal — cost per tonne of CO2 across 14 biomass pathways, with adjustable assumptions",
-      "language": "HTML",
-      "stars": 0,
-      "updated": "2026-10-29"
     }
   ]
 }
