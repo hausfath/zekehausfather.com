@@ -1,13 +1,13 @@
 {
   "source": "Media coverage",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "note": "Curated highlights plus major-outlet coverage from GDELT and Google News (past 12 months).",
   "items": [
     {
-      "title": "Super El Niño will temporarily reduce the rate at which the planet is warming",
-      "outlet": "New Scientist",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHphXzh0Rl8yU2JSUkhsYkxPX1N2cThUbXp1SkJNV0VJeTBpSG42TEhRa2FydkRHOU10RE81Q3VveU9vR2h1cW55emtzS3ZjUXlFR3JoZUtnS1hOMnN6RU5ueER4R0VwbG5FVWxQUkZHWk1KNmRGQ0haMFpiRXJ4cE9VOWViM2htMDhiMGFoX1h0MUw2N1M2NGxlbTg0clpwZ2V1SmI4alZ5YTVHRlk2Rw?oc=5",
-      "date": "2026-12-07",
+      "title": "El Niño remains dangerous, but meteorologists are divided on whether it's strongest on record",
+      "outlet": "PBS NewsHour",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObURPMzJPMUptaVdtdUF6QWZwR1RYTldQVF9HMlN5cjBGRUtDMUxybEJ6Qkhha0lMY3R6WDdwMWd6Q2N6WThtTXhRRnNDVjFxbmgwVndsc2dpc19rOV8zblZZUXBvanBUMVNqbTBkLXVNSzRmdDhmVDlOZTRpWG5JMWxKR2NVdjNYemlqQlAyTHVfU1JtTzhJYUh6bUNNOW8xRlU3bnI3bXBhaVNTZldRNGtNUl9JMjdYRjBQTVdrVUtQamVWLTUw?oc=5",
+      "date": "2026-12-11",
       "note": ""
     },
     {
@@ -333,6 +333,13 @@
       "note": "Interviewed on wildfire trends: each 1°C of fire-season warming in Canada 'is associated with an 80% increase in the amount of area burned that year.'"
     },
     {
+      "title": "Are extreme wildfires the new normal? : Short Wave",
+      "outlet": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0NDcwR2U0V0E1VkpvSGxtZVJSdHh2cm9ucFRBbEVZa25QcHFENzNVbERGZ016NXpENHFrWWpBQ2xvU3k4bkROMzBCR0pJb3h5SmNHeXRBN1g?oc=5",
+      "date": "2026-07-29",
+      "note": ""
+    },
+    {
       "title": "This El Niño Is on Track to Become the Strongest on Record by a 'Mind-Blowing Margin'",
       "outlet": "Gizmodo",
       "url": "https://gizmodo.com/this-el-nino-is-on-track-to-become-the-strongest-on-record-by-a-mind-blowing-margin-2000791352",
@@ -415,13 +422,6 @@
       "url": "https://www.propublica.org/article/wedges-climate-research-bp-fossil-fuel-princeton",
       "date": "2026-06-25",
       "note": "Quoted that after decades of delay, holding warming to the old targets has become 'functionally impossible.'"
-    },
-    {
-      "title": "Why a notably warm start to the year foreshadows what's ahead",
-      "outlet": "The Washington Post",
-      "url": "https://www.washingtonpost.com/weather/2026/06/12/why-notably-warm-start-year-foreshadows-whats-ahead/",
-      "date": "2026-06-12",
-      "note": "Featured his Climate Dashboard and 2026/2027 global temperature projections."
     }
   ]
 }
