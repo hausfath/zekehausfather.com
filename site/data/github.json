@@ -1,7 +1,7 @@
 {
   "source": "GitHub",
   "profile_url": "https://github.com/hausfath",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "repos": [
     {
       "name": "datacenter-methane",
@@ -33,7 +33,7 @@
       "description": "Statistical year-ahead forecast of global mean surface temperature and ENSO removal with an exponential lag kernel",
       "language": "Python",
       "stars": 0,
-      "updated": "2026-12-15"
+      "updated": "2026-12-27"
     },
     {
       "name": "cmip7-analysis",
