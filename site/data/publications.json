@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
   "author_url": "https://openalex.org/A5085329398",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "count": 42,
   "publications": [
     {
@@ -9,7 +9,7 @@
       "title": "Ocean Heat Content Sets Another Record in 2025",
       "venue": "Advances in Atmospheric Sciences",
       "url": "https://doi.org/10.1007/s00376-026-5876-0",
-      "cites": 58
+      "cites": 60
     },
     {
       "year": 2026,
@@ -37,28 +37,28 @@
       "title": "Indicators of Global Climate Change 2024: annual update of key indicators of the state of the climate system and human influence",
       "venue": "Earth system science data",
       "url": "https://doi.org/10.5194/essd-17-2641-2025",
-      "cites": 511
+      "cites": 520
     },
     {
       "year": 2025,
       "title": "Record High Temperatures in the Ocean in 2024",
       "venue": "Advances in Atmospheric Sciences",
       "url": "https://doi.org/10.1007/s00376-025-4541-3",
-      "cites": 132
+      "cites": 134
     },
     {
       "year": 2025,
       "title": "An assessment of current policy scenarios over the 21st century and the reduced plausibility of high-emissions pathways",
       "venue": "Dialogues on Climate Change",
       "url": "https://doi.org/10.1177/29768659241304854",
-      "cites": 75
+      "cites": 76
     },
     {
       "year": 2024,
       "title": "Durability of carbon dioxide removal is critical for Paris climate goals",
       "venue": "Communications Earth & Environment",
       "url": "https://doi.org/10.1038/s43247-024-01808-7",
-      "cites": 112
+      "cites": 114
     },
     {
       "year": 2024,
@@ -72,7 +72,7 @@
       "title": "Future demand for electricity generation materials under different climate mitigation scenarios",
       "venue": "Joule",
       "url": "https://doi.org/10.1016/j.joule.2023.01.001",
-      "cites": 201
+      "cites": 205
     },
     {
       "year": 2023,
@@ -100,7 +100,7 @@
       "title": "Climate simulations: recognize the ‘hot model’ problem",
       "venue": "Nature",
       "url": "https://doi.org/10.1038/d41586-022-01192-2",
-      "cites": 603
+      "cites": 610
     },
     {
       "year": 2022,
@@ -135,35 +135,35 @@
       "title": "An Assessment of Earth's Climate Sensitivity Using Multiple Lines of Evidence",
       "venue": "Reviews of Geophysics",
       "url": "https://doi.org/10.1029/2019rg000678",
-      "cites": 1545
+      "cites": 1550
     },
     {
       "year": 2020,
       "title": "Emissions – the ‘business as usual’ story is misleading",
       "venue": "Nature",
       "url": "https://doi.org/10.1038/d41586-020-00177-3",
-      "cites": 1521
+      "cites": 1530
     },
     {
       "year": 2020,
       "title": "The Berkeley Earth Land/Ocean Temperature Record",
       "venue": "Earth system science data",
       "url": "https://doi.org/10.5194/essd-12-3469-2020",
-      "cites": 773
+      "cites": 778
     },
     {
       "year": 2020,
       "title": "Evaluating the Performance of Past Climate Model Projections",
       "venue": "Geophysical Research Letters",
       "url": "https://doi.org/10.1029/2019gl085378",
-      "cites": 327
+      "cites": 328
     },
     {
       "year": 2020,
       "title": "RCP8.5 is a problematic scenario for near-term emissions",
       "venue": "Proceedings of the National Academy of Sciences",
       "url": "https://doi.org/10.1073/pnas.2017124117",
-      "cites": 189
+      "cites": 190
     },
     {
       "year": 2020,
@@ -177,14 +177,14 @@
       "title": "Contribution of the land sector to a 1.5 °C world",
       "venue": "Nature Climate Change",
       "url": "https://doi.org/10.1038/s41558-019-0591-9",
-      "cites": 815
+      "cites": 816
     },
     {
       "year": 2019,
       "title": "How fast are the oceans warming?",
       "venue": "Science",
       "url": "https://doi.org/10.1126/science.aav7619",
-      "cites": 627
+      "cites": 630
     },
     {
       "year": 2019,
@@ -247,7 +247,7 @@
       "title": "Climate benefits of natural gas as a bridge fuel and potential delay of near-zero energy systems",
       "venue": "Applied Energy",
       "url": "https://doi.org/10.1016/j.apenergy.2015.10.016",
-      "cites": 174
+      "cites": 175
     },
     {
       "year": 2015,
@@ -296,7 +296,7 @@
       "title": "A High‐Resolution Statistical Model of Residential Energy End Use Characteristics for the United States",
       "venue": "Journal of Industrial Ecology",
       "url": "https://doi.org/10.1111/j.1530-9290.2010.00279.x",
-      "cites": 111
+      "cites": 112
     }
   ]
 }
