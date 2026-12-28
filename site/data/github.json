@@ -1,8 +1,16 @@
 {
   "source": "GitHub",
   "profile_url": "https://github.com/hausfath",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "repos": [
+    {
+      "name": "past-warming-projections",
+      "url": "https://github.com/hausfath/past-warming-projections",
+      "description": "How well past projections of global warming have held up: charts, video and an interactive page",
+      "language": "Python",
+      "stars": 0,
+      "updated": "2026-12-28"
+    },
     {
       "name": "datacenter-methane",
       "url": "https://github.com/hausfath/datacenter-methane",
@@ -41,15 +49,7 @@
       "description": "CMIP7 historical warming and climate sensitivity compared with observations and CMIP6",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-21"
-    },
-    {
-      "name": "agu26-schedule",
-      "url": "https://github.com/hausfath/agu26-schedule",
-      "description": "Phone-friendly personal schedule for AGU26 (CDR, climate sensitivity, observed temperature, SRM, CMIP7)",
-      "language": "Python",
-      "stars": 0,
-      "updated": "2026-12-07"
+      "updated": "2026-12-28"
     }
   ]
 }
