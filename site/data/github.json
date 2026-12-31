@@ -1,7 +1,7 @@
 {
   "source": "GitHub",
   "profile_url": "https://github.com/hausfath",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "repos": [
     {
       "name": "past-warming-projections",
@@ -41,7 +41,7 @@
       "description": "Statistical year-ahead forecast of global mean surface temperature and ENSO removal with an exponential lag kernel",
       "language": "Python",
       "stars": 0,
-      "updated": "2026-12-27"
+      "updated": "2026-12-31"
     },
     {
       "name": "cmip7-analysis",
