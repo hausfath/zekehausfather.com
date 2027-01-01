@@ -1,8 +1,16 @@
 {
   "source": "GitHub",
   "profile_url": "https://github.com/hausfath",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "repos": [
+    {
+      "name": "space-datacenters-climate",
+      "url": "https://github.com/hausfath/space-datacenters-climate",
+      "description": "Climate and ozone effects of orbital data centers: methodology, code and data",
+      "language": "Python",
+      "stars": 0,
+      "updated": "2026-12-31"
+    },
     {
       "name": "past-warming-projections",
       "url": "https://github.com/hausfath/past-warming-projections",
@@ -42,14 +50,6 @@
       "language": "Python",
       "stars": 0,
       "updated": "2026-12-31"
-    },
-    {
-      "name": "cmip7-analysis",
-      "url": "https://github.com/hausfath/cmip7-analysis",
-      "description": "CMIP7 historical warming and climate sensitivity compared with observations and CMIP6",
-      "language": "Python",
-      "stars": 2,
-      "updated": "2026-12-28"
     }
   ]
 }
